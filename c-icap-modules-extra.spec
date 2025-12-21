@@ -10,6 +10,8 @@ Group:		System/Servers
 URL:		https://sourceforge.net/projects/c-icap/
 Source0:	http://sourceforge.net/projects/c-icap/files/c-icap-modules/0.2.x/c_icap_modules-%{version}.tar.gz
 Patch1:		c_icap_modules-0.3.2-db.patch
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
 BuildRequires:	clamav-devel
 BuildRequires:  c-icap-devel
 BuildRequires:  automake
